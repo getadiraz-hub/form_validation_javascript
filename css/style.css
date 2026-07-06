@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+.divForm{
+    width: 500px;
+    margin:50px auto;
+    padding:10px;
+    border: 1px solid black;
+}
+
+.divForm p{
+    text-align: center;
+    font-size: 30px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    display: block;
+    width: 100%;
+    padding: 5px 10px;
+    margin-bottom: 20px;
+}
+input[type="submit"]{
+    display: block;
+    margin:0 auto;
+    padding:10px 20px;
+    background-color: blue;
+    color:white;
+}
+
+
+#nameError, #emailError, #contactError, #passwordError1, #passwordError2 {
+    font-size: 16px;
+    color:red;
+}

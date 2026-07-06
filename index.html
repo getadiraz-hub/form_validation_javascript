@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- fullname, email, contact,gender, password, confirm password -->
+     <div class="divForm">
+        <p>Registration Form</p>
+        <form action="success.html" id="regForm">
+            <label for="fullname">Full Name:</label>
+            <input type="text" name="fullname" id="fullname">
+            <p class="error" id="nameError"></p>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email">
+            <p class="error" id="emailError"></p>
+            <label for="contact">Contact:</label>
+            <input type="text" name="contact" id="contact">
+            <p class="error" id="contactError"></p>
+            <label for="password">Password:</label>
+            <input type="text" name="password" id="password">
+            <p class="error" id="passwordError1"></p>
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" name="confirm_password" id="confirm_password">
+            <p class="error" id="passwordError2"></p>
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <p class="error" id="genderError"></p>
+            <input type="submit" value="submit" name="submit" id="submit">
+        </form>
+     </div>
+     
+     <script src="./js/script.js"></script>
+</body>
+</html>
